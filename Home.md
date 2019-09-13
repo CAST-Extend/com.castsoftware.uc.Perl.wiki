@@ -48,8 +48,7 @@
         <h1> 4. Installation instructions </h1>
         <p> <span>Perl extension has standard installation as described
             in CAST documentation under <a
-              href="https://doc.castsoftware.com/display/EXTEND/Install+an+extension">"Install
-              an Extension"</a><br>
+              href="https://doc.castsoftware.com/display/EXTEND/Install+an+extension">"Install an Extension"</a><br>
           </span> </p>
         <h1>5. Packaging, delivering and analyzing your source code</h1>
         <p>Perl extension does not have DMT discoverer. That necessitate
@@ -233,6 +232,11 @@
         <p>2.0.0 is a major release. It adds, changes and fixes multiple
           points. Because of which, QR results may not be comparable to
           earlier versions of Perl extension.<br>
+        </p>
+        <p>Associated value type for QR #235016 "Perl: Avoid Too Many
+          Copy Pasted Artifacts" has been corrected to have type
+          "integer". This fixes inability of downloading "List of new
+          violations" from dashboard.<br>
         </p>
         <h2>6.9 File Types</h2>
         <p>Perl extension no longer parses files of type apg\APG.<br>
