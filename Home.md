@@ -56,15 +56,197 @@
           that once code is delivered using DMT, analysis unit for Perl
           is created manually.<br>
         </p>
-        <h1>6. What results can you expect?</h1>
+        <p><br>
+        </p>
+        <h1><a name="6._Whats_new_in_2.0.0"></a>6. What's new in 2.0.0</h1>
+        <h2>6.1 Packaging</h2>
+        <p><b>Important: </b>Earlier versions of Perl extension changes
+          code in deploy folder itself instead of following standard
+          scheme of using LISA folder. Therefore after upgrade, you will
+          need to repackage the application.<br>
+        </p>
+        <h2>6.2 Object Types<br>
+        </h2>
+        <h3>New Object Types<br>
+        </h3>
+        <table width="948" cellspacing="2" cellpadding="2">
+          <tbody>
+            <tr>
+              <td width="200" valign="top" align="center"><b>Object</b><b><br>
+                </b></td>
+              <td valign="top" align="center"><b>Description</b><b><br>
+                </b></td>
+            </tr>
+            <tr>
+              <td width="200" valign="top">Perl Package\Class </td>
+              <td valign="top">Perl Package (class)</td>
+            </tr>
+            <tr>
+              <td width="200" valign="top">Perl Package Method</td>
+              <td valign="top">Perl subroutine that is inside Perl
+                package (class). Earlier subroutines which were part of
+                Package but were being identified as plain "Perl
+                Subroutine" will now be identified correctly as Perl
+                Package Method.<br>
+              </td>
+            </tr>
+            <tr>
+              <td width="200" valign="top">Perl Package Constructor</td>
+              <td valign="top">Perl Package (class) constructor -
+                subroutine with name "new". Earlier subroutines with
+                name "new" which were part of Package but were being
+                identified as plain "Perl Subroutine" will now be
+                identified correctly as Perl Package Constructor.</td>
+            </tr>
+            <tr>
+              <td width="200" valign="top">Perl Library</td>
+              <td valign="top">Perl Library represents each .pm file.
+                Earlier pm files as well were being identified as Perl
+                Program. This now will be correctly identified as Perl
+                Library.<br>
+              </td>
+            </tr>
+            <tr>
+              <td width="200" valign="top">Perl CGI Program</td>
+              <td valign="top">Perl CGI program represents .cgi file
+                with first line as shebang indicating that it is meant
+                for Perl interpreter. If .cgi file does not contain
+                shebang for Perl will not be identified as Perl CGI
+                program.<br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Representation of Anonymous Subroutines</h3>
+        <p>From 2.0.0, Perl anonymous subroutines will be identified.
+          These were not being identified earlier. They will be
+          represented by Perl subroutine type and will have name
+          "AnonSubN" where N is serial number incremented starting at 1
+          in each file.<br>
+        </p>
+        <h3>Deprecated Object Types<br>
+        </h3>
+        <p>Following object types are deleted because Perl does not have
+          equivalent constructs to represent them.<br>
+        </p>
+        <table width="510" cellspacing="2" cellpadding="2">
+          <tbody>
+            <tr align="center">
+              <td valign="top"><b>Deleted Object Types</b><br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">Perl Function<br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">Perl Berkeley Subroutine DELETE<br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">Perl Berkeley Subroutine GET<br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">Perl Berkeley Subroutine PUT<br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <h2>6.3 Links</h2>
+        <h3>New Links</h3>
+        <table width="998" cellspacing="2" cellpadding="2">
+          <tbody>
+            <tr>
+              <td valign="top" align="center"><b>Link Type</b><b><br>
+                </b></td>
+              <td valign="top" align="center"><b>Description</b><b><br>
+                </b></td>
+            </tr>
+            <tr>
+              <td valign="top">Include Link<br>
+              </td>
+              <td valign="top">These links will be created between
+                different Perl artifacts. They are based on standard
+                Perl constructs use and require that are used to include
+                Perl files.<br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">Call (Perform)<br>
+              </td>
+              <td valign="top">In addition to standard Perl subroutine
+                call notation, Call (Perform) links will also be created
+                between and to Perl package methods using member access
+                operator (-&gt;) and scope resolution operator (::).<br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Change in Link Creation Mechanism</h3>
+        <p>Perl extension uses UA (Universal Analyzer) to analyze Perl
+          files. While creating links UA creates links to all artifacts
+          with same name. In order to limit it and create correct links,
+          now Call (Perform) links will be created based on included
+          artifacts (Perl program, library, cgi) represented by include
+          links.</p>
+        <h2>6.4 Sizing Measures</h2>
+        <h3>New Sizing Measures</h3>
+        <p>Following sizing measures have been added:<br>
+        </p>
+        <table width="504" cellspacing="2" cellpadding="2">
+          <tbody>
+            <tr align="center">
+              <td valign="top"><b>Sizing Measures</b><br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">Number of Perl CGI Programs</td>
+            </tr>
+            <tr>
+              <td valign="top">Number of Perl Libraries</td>
+            </tr>
+            <tr>
+              <td valign="top">Number of Perl Packages\Classes</td>
+            </tr>
+          </tbody>
+        </table>
+        <p><br>
+        </p>
+        <h2>6.5 Comment Patterns</h2>
+        <p>A new comment pattern identifying end of file doc comment has
+          been added. This will avoid artifacts being identified which
+          are part of comments.<br>
+        </p>
+        <h2>6.6 ESQL Patterns</h2>
+        <p>ESQL patterns have been refined so that less random text is
+          considered as ESQL. This will improve link C\S link creation.<br>
+        </p>
+        <h2>6.7 Pre-processor Changes</h2>
+        <p>1. A bug has been fixed where space in deploy path would make
+          pre-processor not work.<br>
+          2. Now pre-processor does not change the files in deploy
+          folder. Instead, standard mechanism is followed using LISA
+          folder.<br>
+        </p>
+        <h2>6.8 QR Results</h2>
+        <p>2.0.0 is a major release. It adds, changes and fixes multiple
+          points. Because of which, QR results may not be comparable to
+          earlier versions of Perl extension.<br>
+        </p>
+        <h2>6.9 File Types</h2>
+        <p>Perl extension no longer parses files of type apg\APG.<br>
+        </p>
+        <p> </p>
+        <h1>7. What results can you expect?</h1>
         <p> <span>Once the analysis/snapshot generation has completed,
             you can view the results in standard fashion. The
             following&nbsp;</span> <strong>objects</strong> <span>,&nbsp;</span>
           <strong>links</strong> <span>will be displayed in CAST
             Enlighten. You can view Quality Rules results in dashboard
             after snapshot.</span> </p>
-        <h2>6.1 Objects</h2>
-        <table class="wrapped" width="615" height="378" >
+        <h2>7.1 Objects</h2>
+        <table class="wrapped" width="615" height="378">
           <tbody>
             <tr>
               <th>Icon</th>
@@ -157,8 +339,8 @@
           </tbody>
         </table>
         <p></p>
-        <h2>6.2 Links</h2>
-        <table class="wrapped" >
+        <h2>7.2 Links</h2>
+        <table class="wrapped">
           <tbody>
             <tr>
               <th> <span style="color: rgb(0,0,0);">Source</span> </th>
@@ -196,11 +378,11 @@
           i.e. objects are linked from Perl Library\Program\CGI
           program\Package (class) which are included using Perl specific
           include syntax (use, require) </p>
-        <h2>6.3 Quality Rules</h2>
+        <h2>7.3 Quality Rules</h2>
         <ul>
         </ul>
         <br>
-        <table cellspacing="2" cellpadding="2" >
+        <table cellspacing="2" cellpadding="2">
           <tbody>
             <tr align="center">
               <td width="100" valign="top" align="center"><b>ID</b><br>
@@ -412,10 +594,10 @@
         <ul>
           <br>
         </ul>
-        <h2>6.4 Sizing Measures</h2>
+        <h2>7.4 Sizing Measures</h2>
         <p> </p>
         <br>
-        <table cellspacing="2" cellpadding="2" >
+        <table cellspacing="2" cellpadding="2">
           <tbody>
             <tr>
               <td width="100" valign="top" align="center"><b>ID</b><br>
@@ -463,11 +645,36 @@
         </table>
         <ul>
         </ul>
-        <h1>7. Known Limitations</h1>
-        <p> <span>None</span> </p>
-        <h1>8. Analysis strategy</h1>
+        <h2>7.5 File Types Handled</h2>
+        <table width="291" cellspacing="2" cellpadding="2">
+          <tbody>
+            <tr align="center">
+              <td valign="top"><b>File Types Handled</b><br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">pl<br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">pm<br>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">cgi<br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p><br>
+        </p>
+        <h1>8. Known Limitations</h1>
+        <p> <span>1. Perl qq or q operator: Currently, qq or q operator
+          </span>is not considered as string. This will be fixed in
+          later version. </p>
+        <h1>9. Analysis strategy</h1>
         <p> <span>None</span>&nbsp; </p>
-        <h1>9. Extension versioning</h1>
+        <h1>10. Extension versioning</h1>
         <p>&nbsp;</p>
         <table class="wrapped">
           <thead> <tr>
@@ -500,9 +707,10 @@
             <tr>
               <td valign="top">2.0.0<br>
               </td>
-              <td valign="top">2-Sept-2019<br>
+              <td valign="top">10-Sept-2019<br>
               </td>
-              <td valign="top"><br>
+              <td valign="top">Please see <a
+                  href="#6._Whats_new_in_2.0.0">What's New in 2.0.0</a><br>
               </td>
             </tr>
           </tbody>
