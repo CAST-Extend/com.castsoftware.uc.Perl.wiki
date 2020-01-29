@@ -720,7 +720,25 @@
           </tbody>
         </table>
         <p>&nbsp;</p>
-        <p>&nbsp;</p>
+        <h1>&nbsp;2.0.1</h1>
+        <h2>Fixes</h2>
+        <table width="100%" cellspacing="2" cellpadding="2" border="1">
+          <tbody>
+            <tr>
+              <th width="750" valign="top">Issue<br>
+              </th>
+              <th width="750" valign="top">Summary<br>
+              </th>
+            </tr>
+            <tr>
+              <td width="750" valign="top"><a
+                  href="https://github.com/CAST-Extend/com.castsoftware.uc.Perl/issues/1">https://github.com/CAST-Extend/com.castsoftware.uc.Perl/issues/1</a></td>
+              <td width="750" valign="top">Perl does not support "use
+                somelib()" syntax<br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </body>
