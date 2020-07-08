@@ -62,7 +62,10 @@
         <p><b>Important: </b>Earlier versions of Perl extension changes
           code in deploy folder itself instead of following standard
           scheme of using LISA folder. Therefore after upgrade, you will
-          need to repackage the application.<br>
+          need to repackage the application.
+
+Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet.
+<br>
         </p>
         <h2>6.2 Object Types<br>
         </h2>
