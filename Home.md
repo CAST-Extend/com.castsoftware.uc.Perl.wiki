@@ -202,4 +202,4 @@ Perl extension no longer parses files of type apg/APG.
 |2.0.0|13 Sep 2019|See https://github.com/CAST-Extend/com.castsoftware.uc.Perl/wiki#7-whats-new-in-200|
 |2.0.1|29 Jan 2020|See https://github.com/CAST-Extend/com.castsoftware.uc.Perl/issues/1 - Perl does not support "use somelib()" syntax)|
 |2.0.2|7 Apr 2022|-|
-|2.0.3|12 Jul 2022|-|
+|2.0.3|12 Jul 2022|Fixes an issue which was causing inconsistency with results of the rule "235016 - Perl: Avoid Too Many Copy Pasted Artifacts": The total number of checked artifacts was always 0 or not displayed when when there were some failed artifacts.|
