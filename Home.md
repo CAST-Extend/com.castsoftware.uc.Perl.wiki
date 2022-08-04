@@ -199,7 +199,7 @@ Perl extension no longer parses files of type apg/APG.
 |-|-|-|
 |1.8.0|22 Feb 2017|-|
 |1.9.0|17 Apr 2018|-|
-|2.0.0|13 Sep 2019|See https://github.com/hurrellit/hurrellit.github.io/wiki#7-whats-new-in-200|
+|2.0.0|13 Sep 2019|See https://github.com/CAST-Extend/com.castsoftware.uc.Perl/wiki#7-whats-new-in-200|
 |2.0.1|29 Jan 2020|See https://github.com/CAST-Extend/com.castsoftware.uc.Perl/issues/1 - Perl does not support "use somelib()" syntax)|
 |2.0.2|7 Apr 2022|-|
 |2.0.3|12 Jul 2022|-|
