@@ -32,15 +32,15 @@ Once the analysis/snapshot generation has completed, you can view the results in
 
 |Icon|Description|
 |-|-|
-|![Perl Project](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlProject.png)|Perl Project.|
-|![Perl Program](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlProgram.png)|Perl Program represents each .pl file.|
-|![Perl Library](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlLibrary.png)|Perl Library represents each .pm file.|
-|![Perl CGI Program](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlCGIProgram.png)|Perl CGI program represents .cgi file with first line as shebang indicating that it is meant for Perl interpreter.|
-|![Perl Package/Class](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlPackage.png)|Perl Package/Class.|
-|![Perl Package Method](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlPackageMethod.png)|Perl Method that is inside Perl package (class).|
-|![Perl Package Constructor](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlPackageConstructor.png)|Perl Package (class) constructor - subroutine with name "new".|
-|![Perl Function](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlFunction.png)|Perl Function.|
-|![Perl Subroutine](https://raw.githubusercontent.com/hurrellit/hurrellit.github.io/master/PerlSubroutine.png)|Perl Subroutine that is not inside Perl package/class.|
+|![Perl Project](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlProject.png)|Perl Project.|
+|![Perl Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlProgram.png)|Perl Program represents each .pl file.|
+|![Perl Library](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlLibrary.png)|Perl Library represents each .pm file.|
+|![Perl CGI Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlCGIProgram.png)|Perl CGI program represents .cgi file with first line as shebang indicating that it is meant for Perl interpreter.|
+|![Perl Package/Class](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlPackage.png)|Perl Package/Class.|
+|![Perl Package Method](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlPackageMethod.png)|Perl Method that is inside Perl package (class).|
+|![Perl Package Constructor](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlPackageConstructor.png)|Perl Package (class) constructor - subroutine with name "new".|
+|![Perl Function](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlFunction.png)|Perl Function.|
+|![Perl Subroutine](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.Perl/master/PerlSubroutine.png)|Perl Subroutine that is not inside Perl package/class.|
 
 ## 6.2 Links
 
