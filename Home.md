@@ -14,7 +14,7 @@ Perl extension provides support for analyzing Perl source code. If your applicat
 
 # 3. Prerequisites
 
-Installation of compatible AIP Core release (see [CAST AIP Core Compatibility](#1._Description))  
+Installation of compatible AIP Core release.
 
 # 4. Installation instructions
 
