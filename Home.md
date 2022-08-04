@@ -23,12 +23,12 @@
           install this extension.<br>
         </p>
         <h1 class="pagetitle with-breadcrumbs"> <span
-            class="with-breadcrumbs">2. CAST AIP compatibility</span> </h1>
+            class="with-breadcrumbs">2. CAST AIP Core compatibility</span> </h1>
         <table class="wrapped">
           <tbody>
             <tr>
               <th>
-                <div class="tablesorter-header-inner">CAST AIP release</div>
+                <div class="tablesorter-header-inner">AIP Core release</div>
               </th>
               <th>
                 <div class="tablesorter-header-inner">Supported</div>
@@ -42,8 +42,8 @@
           </tbody>
         </table>
         <h1>3. Prerequisites</h1>
-        <p>Installation of compatible CAST AIP release (see <a
-            href="#1._Description">CAST AIP Compatibility</a>)<br>
+        <p>Installation of compatible AIP Core release (see <a
+            href="#1._Description">CAST AIP Core Compatibility</a>)<br>
         </p>
         <h1> 4. Installation instructions </h1>
         <p> <span>Perl extension has standard installation as described
