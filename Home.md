@@ -193,7 +193,7 @@ Perl extension no longer parses files of type apg/APG.
 
 * Perl qq or q operator: Currently, qq or q operator is not considered as string. This will be fixed in later version.
 
-# 10. Extension versioning
+# 9. Extension versioning
 
 |Version|Date|Key notes|
 |-|-|-|
