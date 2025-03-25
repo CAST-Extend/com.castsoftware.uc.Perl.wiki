@@ -8,9 +8,10 @@ Perl extension provides support for analyzing Perl source code. If your applicat
 
 # 2. CAST AIP Core compatibility
 
-|AIP Core release|Supported|
+|Core release|Supported|
 |-|-|
-|8.3.x|Y|
+|v3/8.4.x|Y (from release 2.0.4)|
+|v2/8.3.x|Y|
 
 # 3. Prerequisites
 
