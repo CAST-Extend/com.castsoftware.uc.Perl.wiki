@@ -6,7 +6,7 @@ This extension provides support for analyzing Perl source code.
 
 Perl extension provides support for analyzing Perl source code. If your application has Perl source code, you should install this extension.  
 
-# 2. CAST AIP Core compatibility
+# 2. Compatibility
 
 |Core release|Supported|
 |---|---|
