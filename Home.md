@@ -205,3 +205,4 @@ Perl extension no longer parses files of type apg/APG.
 |2.0.2|7 Apr 2022|-|
 |2.0.3|12 Jul 2022|Fixes an issue which was causing inconsistency with results of the rule "235016 - Perl: Avoid Too Many Copy Pasted Artifacts": The total number of checked artifacts was always 0 or not displayed when there were some failed artifacts.|
 |2.0.4|25 Mar 2025|Fixes two issues where the extension fails to install: 1) A failure to install with the error "Metric 7124, inconsistent name for parameter #1, name 'Minimum Functional Evolvability' does not match 'Maximum Functional Evolvability'", 2) A failure to install in a Linux/Docker environment.|
+|2.1.0| Fixes one customer ticket (51120) where an issue was causing an installation error linked to Metric Tree's parameter for Metric 7124. In addition the extension is now compatible with an installation on Linux/Docker. |
